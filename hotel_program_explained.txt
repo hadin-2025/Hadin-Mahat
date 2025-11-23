@@ -1,0 +1,46 @@
+Hotel Booking Program - Humanized Explanation
+
+This program is designed to help manage hotel room bookings, calculate
+charges, and maintain guest records.
+
+1.  Room Selection & Pricing The user selects a room type (1–4). Each
+    room type has a fixed price per night:
+
+    -   Type 1: ₹1400
+    -   Type 2: ₹2200
+    -   Type 3: ₹2600
+    -   Type 4: ₹3500
+
+    After selecting the room, the user enters the number of days they
+    will stay.
+    The program calculates:
+
+    -   Total amount without GST
+    -   GST at 20%
+    -   Final amount including GST
+
+2.  Guest Information Entry The program repeatedly asks for guest
+    details:
+
+    -   Name
+    -   Nationality
+    -   Permanent address
+    -   Check-in date & time
+    -   Check-out date & time
+    -   Room number
+    -   Phone number
+
+    If the guest is Indian, the program asks for their Aadhar number.
+    Otherwise, it stores “passport needed”.
+
+    Each guest’s information is stored in a Record dictionary with the
+    room number as the key.
+
+3.  Ending Entry After each entry, the program asks if you want to add
+    another guest (yes/no).
+    If “no”, the loop stops and the full record is printed.
+
+4.  Output Finally, the program displays:
+
+    -   Room types and prices
+    -   All guest records entered during the session
